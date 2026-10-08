@@ -23,6 +23,7 @@
     ./background/background.nix
     ./reversing/reversing.nix
     ./terminal-programming/terminal-programming.nix
+    ./mangowc.nix
   ];
 
   environment.systemPackages = [

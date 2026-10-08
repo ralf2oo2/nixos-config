@@ -37,6 +37,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    mango = {
+      url = "github:mangowm/mango";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     git-hooks.url = "github:cachix/git-hooks.nix";
   };
 
@@ -51,6 +56,7 @@
       nixpkgs-stable-2411,
       tidal-overlay,
       nvf,
+      mango,
       ...
     }@inputs:
     let
