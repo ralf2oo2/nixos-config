@@ -44,6 +44,6 @@
     pkgs.qdirstat
     pkgs.chromium
     (import ./intellijmc.nix {inherit pkgs;})
-    (import ./openmw-clockwork.nix {inherit pkgs;})
+    # (import ./openmw-clockwork.nix {inherit pkgs;})
   ];
 }
