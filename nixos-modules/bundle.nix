@@ -8,7 +8,8 @@
     #./xfconf.nix
     ./git.nix
     ./nvidia.nix
-    ./cinnamon.nix
+    # ./cinnamon.nix
+    ./kde/kde.nix
     ./steam.nix
     ./java.nix
     ./filesystem.nix
@@ -25,6 +26,7 @@
     ./terminal-programming/terminal-programming.nix
     # ./mangowc.nix
     ./unpackaged/bundle.nix
+    ./sddm.nix
   ];
 
   environment.systemPackages = [

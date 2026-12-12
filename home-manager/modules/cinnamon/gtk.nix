@@ -3,6 +3,7 @@
   
   home.sessionVariables = {
     XCURSOR_THEME = "OpenZone_Fire_Slim";
+    ELECTRON_OZONE_PLATFORM_HINT = "wayland";
   };
   home.file.".icons/default/index.theme".text = ''
     [Icon Theme]

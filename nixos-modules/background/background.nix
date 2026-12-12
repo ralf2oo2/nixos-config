@@ -17,7 +17,6 @@ let
     fi
 
     ${pkgs.glib}/bin/gsettings set org.cinnamon.desktop.background picture-uri "file://$WALLPAPER"
-    ${pkgs.glib}/bin/gsettings set org.cinnamon.desktop.background picture-uri-dark "file://$WALLPAPER"
   '';
 in
 {
@@ -27,7 +26,7 @@ in
     serviceConfig = {
       Type = "oneshot";
       ExecStart = "${wallpaperScript}/bin/change-wallpaper";
-      PassEnvironment = [ "DBUS_SESSION_BUS_ADDRESS" "DISPLAY" "XAUTHORITY" ];
+      PassEnvironment = [ "DBUS_SESSION_BUS_ADDRESS" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP" ];
     };
   };
 

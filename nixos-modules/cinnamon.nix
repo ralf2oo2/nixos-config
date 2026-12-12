@@ -7,7 +7,6 @@
   };
 
   services.displayManager = {
-    sddm.enable = true;
     defaultSession = "cinnamon";
   };
 
@@ -17,17 +16,4 @@
     pkgs.file-roller
     #ulauncher
   ];
-
-  imports = [inputs.silentSDDM.nixosModules.default];
-
-  programs = {
-    gnupg.agent = {
-      enable = true;
-      enableSSHSupport = true;
-    };
-    silentSDDM = {
-      enable = true;
-      theme = "default";
-    };
-  };
 }
