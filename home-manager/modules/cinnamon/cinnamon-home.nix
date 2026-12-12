@@ -3,7 +3,6 @@
 
   imports = [
     ./dconf.nix
-    ./gtk.nix
     ./nemoactions/nemoactions.nix
   ];
 

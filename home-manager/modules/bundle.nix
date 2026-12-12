@@ -10,5 +10,6 @@
     ./zsh/default.nix
     # ./hyprland/hyprland.nix
     # ./mangowc.nix
+    ./gtk.nix
 	];
 }

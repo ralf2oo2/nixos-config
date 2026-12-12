@@ -39,6 +39,7 @@ in{
       };
 
       modules = [
+        inputs.plasma-manager.homeModules.plasma-manager
         config
       ];
     };
