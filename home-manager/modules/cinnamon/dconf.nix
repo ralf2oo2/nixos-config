@@ -1,4 +1,7 @@
 { pkgs, ... }: {
+
+  xdg.configFile."cinnamon-monitors-wayland.xml".source = ./cinnamon-monitors-wayland.xml;
+
   home.packages = with pkgs; [
     dconf
   ];

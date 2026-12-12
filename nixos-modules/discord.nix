@@ -1,8 +1,8 @@
-{pkgs-stable, ...}:{
+{pkgs, ...}:{
   environment.systemPackages = [ 
-    (pkgs-stable.discord.override {
-      withOpenASAR=true;
-      withVencord=true;
+    (pkgs.discord.override {
+      # withOpenASAR=true;
+      # withVencord=true;
     })
   ];
 }

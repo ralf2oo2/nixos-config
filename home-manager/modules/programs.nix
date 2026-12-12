@@ -34,7 +34,7 @@
     pkgs.obs-studio
     pkgs.kdePackages.ark
     pkgs.imhex
-    pkgs.jetbrains.rider
+    # pkgs.jetbrains.rider
     pkgs.protonplus
     pkgs.limo
     pkgs.kdePackages.kate
@@ -43,6 +43,7 @@
     pkgs.blender
     pkgs.qdirstat
     pkgs.chromium
+    pkgs.equibop
     (import ./intellijmc.nix {inherit pkgs;})
     # (import ./openmw-clockwork.nix {inherit pkgs;})
   ];

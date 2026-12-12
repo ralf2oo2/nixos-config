@@ -1,7 +1,6 @@
 { pkgs, inputs, ... }:
 {
-  services.xserver = {
-    enable = true;
+  services = {
     desktopManager = {
       cinnamon.enable = true;
     };

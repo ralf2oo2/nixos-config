@@ -26,7 +26,7 @@ let idea-env = pkgs.buildFHSEnv {
       export JAVA_HOME="${pkgs.jdk17}"
     '';
     
-    runScript = "idea"; 
+    runScript = "intellij-idea"; 
   };
 in
 pkgs.symlinkJoin {

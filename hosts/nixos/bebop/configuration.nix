@@ -21,8 +21,7 @@
     networkmanager-l2tp
     networkmanager-openconnect
     networkmanager-openvpn
-    networkmanager-sstp
-    networkmanager-vpnc
+    networkmanager-libreswan
   ];
 
   virtualisation.podman = {

@@ -11,7 +11,7 @@ let
 
 pkg = stdenv.mkDerivation (finalAttrs: {
   pname = "manatan";
-  version = "3.4.6";
+  version = "6.4.12";
 
   src = 
   let
@@ -26,7 +26,7 @@ pkg = stdenv.mkDerivation (finalAttrs: {
     fetchurl {
       url = "https://github.com/KolbyML/Manatan/releases/download/v${finalAttrs.version}/Manatan-v${finalAttrs.version}-Linux-${system}.tar.gz";
       sha256 = selectSystem {
-        x86_64-linux = "sha256-nghPP6AGmgPlVZF2Mq7XJAOaM+YCsCGor0hhFAVvHos=";
+        x86_64-linux = "sha256-k1U6o43+cv8QC/GsbgkUSAoLO/mK+z+v8ChHbCZszOs=";
         aarch64-linux = "sha256-UzfQ/XXflDaPlVQb37El/q0MXm6IZaqUjC5+JqK9hL8=";
       };
     };
@@ -64,7 +64,7 @@ buildFHSEnv {
     wayland
     libxkbcommon
     freetype
-    libz
+    zlib
     libGL
     libx11
   ];
